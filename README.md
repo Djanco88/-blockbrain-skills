@@ -2,7 +2,7 @@
 
 Skill-Sammlung fuer Blockbrain (Qvest-Nutzung), Stand 30.11.2026. Jeder Ordner unter skills/ ist ein Skill mit SKILL.md als Einstiegspunkt.
 
-## Enthaltene Skills
+## Eigene Skills (Qvest/Projekt)
 
 - qvest-docs: Qvest-Geschaeftsdokumente, Vorlagenstruktur, Stammdaten
 - qvest-tone: Qvest-Markensprache, Tone of Voice, Schreibregeln
@@ -16,6 +16,12 @@ Skill-Sammlung fuer Blockbrain (Qvest-Nutzung), Stand 30.11.2026. Jeder Ordner u
 - projektspecs: Stickpunkte Hardware und Config AV-Rack-Projekt
 - workbook: Kenndaten Arbeitsmaschine und Hyper-V Host
 
+## Plattform-Skills (Vibe, produktgebunden)
+
+artifacts, build-knowledge-from-connectors, build-my-knowledge, canvas, canvas-react, challenge-my-thinking, create-skill-from-knowledge, data-analysis, deep-research, discover-knowledge, doc-coauthoring, document-review, internal-comms, interview-my-knowledge, knowledge-mutations, knowledge-onboarding, meeting-prep, mistral-self-knowledge, presentation-builder, project-chats, research-synthesis, rich-ui, sanitize-knowledge, skill-creator, spreadsheet-builder, stakeholder-translator, structured-extraction, userLibrary, vibe-work-onboarding.
+
+Hinweis: Plattform-Skills referenzieren Vibe-Produktfunktionen (Canvas, Konnektoren, Spreadsheet- und Praesentations-Builder, Laufzeitbibliotheken) und haben ausserhalb dieser Plattform keine ausfuehrbare Funktion.
+
 ## Nutzung
 
-SKILL.md je Ordner als Arbeitsanweisung laden; bei it-av-vergleich und redaktionsrunde gehoeren die weiteren .md-Dateien des Ordners mit dazu.
+SKILL.md je Ordner als Arbeitsanweisung laden; bei Skills mit references/-, methods/-, runtime/-Ordnern gehoeren diese Dateien mit dazu.
